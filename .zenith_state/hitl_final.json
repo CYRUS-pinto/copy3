@@ -1,0 +1,6 @@
+{
+  "status": "SUCCESS",
+  "approvals": {
+    "vuln.py": true
+  }
+}

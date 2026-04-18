@@ -1,0 +1,16 @@
+{
+  "status": "SUCCESS",
+  "findings": [
+    {
+      "filename": "vuln.py",
+      "vulnerabilities": [
+        {
+          "vuln": "OWASP-A03:2021-Injection",
+          "confidence": 0.9,
+          "risk": "HIGH"
+        }
+      ]
+    }
+  ],
+  "total_vulnerable_files": 1
+}

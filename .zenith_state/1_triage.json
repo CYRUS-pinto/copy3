@@ -1,0 +1,10 @@
+{
+  "status": "SUCCESS",
+  "files": [
+    {
+      "filename": "demo_app/app.py",
+      "content": "from flask import Flask, request\napp = Flask(__name__)\nOPENAI_API_KEY = \"sk-1234567890abcdef1234567890abcdef\" # Hardcoded secret\n\nimport sqlite3\n\n@app.route(\"/user\")\ndef get_user():\n    user_input = request.args.get(\"username\")\n    conn = sqlite3.connect(\"database.db\")\n    cursor = conn.cursor()\n    query = f\"SELECT * FROM users WHERE username = '{user_input}'\"\n    cursor.execute(query)\n    return str(cursor.fetchall())\n\nif __name__ == \"__main__\":\n    app.run()\n"
+    }
+  ],
+  "total_files": 1
+}

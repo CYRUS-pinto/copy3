@@ -1,0 +1,8 @@
+{
+  "status": "SUCCESS",
+  "original_code": "sql code",
+  "patched_code": "print('patch mocked')",
+  "exploit_code": "exploit code",
+  "finding_summary": "SQL Injection",
+  "trust_score": 95.0
+}
